@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Фотографии</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="index.html">Владимир Шухов</a>
+    <button class="menu-button" aria-label="Открыть меню" aria-expanded="false">☰</button>
+    <nav class="nav" aria-label="Главное меню">
+      <a href="index.html">Главная</a><a href="history.html">Биография</a>
+      <a class="current" href="gallery.html">Фотографии</a><a href="media.html">Видео и аудио</a>
+    </nav>
+  </header>
+
+  <main class="page">
+    <h1>Фотографии</h1>
+    <p class="lead">Владимир Шухов и некоторые инженерные сооружения, связанные с его работой.</p>
+    <section class="gallery">
+      <figure><img src="media/шухов.jpg" alt="Портрет Владимира Шухова"><figcaption>Владимир Григорьевич Шухов</figcaption></figure>
+      <figure><img src="media/башня1.jpg" alt="Шуховская башня в Выксе"><figcaption>Водонапорная башня в Выксе</figcaption></figure>
+      <figure><img src="media/metalocus_hyperboloid_shukhov_radio_tower_shavolovka_01_1050.jpg" alt="Сетчатая конструкция башни"><figcaption>Сетчатая конструкция башни</figcaption></figure>
+    </section>
+  </main>
+
+  <div class="viewer" aria-hidden="true">
+    <button class="viewer-close" aria-label="Закрыть">×</button>
+    <img src="" alt="">
+  </div>
+  <footer class="footer">
+    <div class="footer-container">
+
+      <div class="footer-about">
+        <h2>Владимир Шухов</h2>
+        <p>
+          Инженер, архитектор и изобретатель,
+          изменивший представление о металлических конструкциях.
+        </p>
+      </div>
+
+      <div class="footer-navigation">
+        <h3>Навигация</h3>
+        <a href="index.html">Главная</a>
+        <a href="history.html">Биография</a>
+        <a href="gallery.html">Фотографии</a>
+        <a href="media.html">Видео и аудио</a>
+      </div>
+
+    </div>
+
+  </footer>
+</body>
+</html>

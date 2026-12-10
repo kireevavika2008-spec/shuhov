@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Видео и аудио</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="index.html">Владимир Шухов</a>
+    <button class="menu-button" aria-label="Открыть меню" aria-expanded="false">☰</button>
+    <nav class="nav" aria-label="Главное меню">
+      <a href="index.html">Главная</a><a href="history.html">Биография</a>
+      <a href="gallery.html">Фотографии</a><a class="current" href="media.html">Видео и аудио</a>
+    </nav>
+  </header>
+
+  <main class="page">
+    <h1>Видео и аудио</h1>
+
+    <section class="content">
+      <h2>Шуховская башня в Выксе</h2>
+       <video class="video-container" controls width="500">
+                <source src="media/видео башня.mp4" type="video/mp4">
+            </video>
+    </section>
+
+    <section class="content pale">
+      <h2>Аудио: короткий радиосигнал</h2>
+      <p>Шуховская башня использовалась для радиовещания. Кнопка ниже включает короткую звуковую последовательность, созданную браузером.</p>
+      <button class="button" id="play-sound" type="button">▶ Включить сигнал</button>
+      <button class="button secondary" id="stop-sound" type="button">Остановить</button>
+      <p id="sound-status" class="note" aria-live="polite">Звук выключен.</p>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="footer-container">
+
+      <div class="footer-about">
+        <h2>Владимир Шухов</h2>
+        <p>
+          Инженер, архитектор и изобретатель,
+          изменивший представление о металлических конструкциях.
+        </p>
+      </div>
+
+      <div class="footer-navigation">
+        <h3>Навигация</h3>
+        <a href="index.html">Главная</a>
+        <a href="history.html">Биография</a>
+        <a href="gallery.html">Фотографии</a>
+        <a href="media.html">Видео и аудио</a>
+      </div>
+
+    </div>
+
+</footer>
+</body>
+  
+</html>

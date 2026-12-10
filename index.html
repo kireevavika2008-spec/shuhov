@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Владимир Шухов-Главная</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="index.html">Владимир Шухов</a>
+    <button class="menu-button" aria-label="Открыть меню" aria-expanded="false">☰</button>
+    <nav class="nav" aria-label="Главное меню">
+      <a class="current" href="index.html">Главная</a>
+      <a href="history.html">Биография</a>
+      <a href="gallery.html">Фотографии</a>
+      <a href="media.html">Видео и аудио</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="welcome">
+      <div>
+        <p class="small-title">Русский инженер и изобретатель</p>
+        <h1>Владимир<br>Григорьевич<br>Шухов</h1>
+        <p>Человек, чьи инженерные идеи изменили представление о строительстве металлических конструкций.</p>
+        <a class="button" href="history.html">Читать биографию</a>
+      </div>
+      <img src="media/шухов.jpg" alt="Портрет Владимира Григорьевича Шухова">
+    </section>
+
+    <section class="content">
+      <h2>Кто такой Шухов?</h2>
+      <p>Владимир Григорьевич Шухов (1853–1939) — российский инженер, архитектор и изобретатель. Он проектировал башни, мосты, резервуары, трубопроводы и промышленные сооружения.</p>
+      <p>Шухов прославился умением создавать прочные, лёгкие и экономичные конструкции. Одно из самых известных его сооружений — радиобашня на Шаболовке в Москве.</p>
+    </section>
+
+    
+
+    <section class="content pale">
+      <h2>Чем он знаменит?</h2>
+      <div class="columns">
+        <article><h3>Гиперболоидные башни</h3><p>Шухов разработал оригинальный принцип сетчатых башенных конструкций.</p></article>
+        <article><h3>Нефтяная промышленность</h3><p>Он предложил важные инженерные решения для хранения и переработки нефти.</p></article>
+        <article><h3>Архитектура</h3><p>Его металлические перекрытия и конструкции отличались лёгкостью и выразительностью.</p></article>
+      </div>
+    </section>
+
+    <section class="api-section">
+      <div class="api-content">
+        <h2>Узнай больше о Шухове</h2>
+        <p>Получите дополнительную информацию о жизни и инженерных достижениях Владимира Шухова.</p>
+
+        <button class="button" id="api-button">
+          Получить информацию
+        </button>
+
+        <div id="api-result" class="api-result" aria-live="polite">
+          Здесь появится дополнительная информация.
+        </div>
+
+        <a id="api-source" href="#" target="_blank" rel="noopener" hidden>
+          Источник информации
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-container">
+
+      <div class="footer-about">
+        <h2>Владимир Шухов</h2>
+        <p>
+          Инженер, архитектор и изобретатель,
+          изменивший представление о металлических конструкциях.
+        </p>
+      </div>
+
+      <div class="footer-navigation">
+        <h3>Навигация</h3>
+        <a href="index.html">Главная</a>
+        <a href="history.html">Биография</a>
+        <a href="gallery.html">Фотографии</a>
+        <a href="media.html">Видео и аудио</a>
+      </div>
+
+    </div>
+
+  </footer>
+</body>
+</html>
